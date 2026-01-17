@@ -1,0 +1,12 @@
+{
+  "notification": {
+    "title": "Care Connect",
+    "body": "Dokter membalas pesan Anda"
+  },
+  "android": {
+    "notification": {
+      "channel_id": "care_connect_channel",
+      "sound": "care_connect_notif"
+    }
+  }
+}
